@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: xau-session-signals
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: DATA_PROVIDER
+        value: twelvedata
+      - key: TWELVEDATA_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: AUTH_USER
+        sync: false
+      - key: AUTH_PASS
+        sync: false
+      - key: TZ_OFFSET
+        value: "3"

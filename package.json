@@ -1,0 +1,9 @@
+{
+  "name": "xau-session-signals",
+  "version": "1.0.0",
+  "description": "XAUUSD Asian range + London/NY liquidity sweep & fib signal system with web dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
